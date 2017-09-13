@@ -5,6 +5,6 @@ Creates a Drivetrain object. `power_curve` should be a list of length 2 lists wh
     
     Returns `True` if `self.rpm` is higher than `self.max_rpm` and `False` otherwise.
 
--`Drivetrain.underrev()`
+- `Drivetrain.underrev()`
 
-    Returns `True` if `self.rpm` is lower than `self.min_rpm` and `False` otherwise.
+    Returns `True` if `self.rpm` is lower than `self.min_rpm` and `False` otherwise
